@@ -1,0 +1,58 @@
+# ========================
+# OS & Editor
+# ========================
+.DS_Store
+.vscode/
+.idea/
+
+# ========================
+# Node.js / PNPM
+# ========================
+node_modules/
+.pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================
+# TypeScript
+# ========================
+*.tsbuildinfo
+
+# ========================
+# Frontend (Vite)
+# ========================
+dist/
+dist-ssr/
+build/
+
+# ========================
+# Environment Variables
+# ========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ========================
+# Backend (Go)
+# ========================
+# Ignore the compiled Go binary
+services/backend/cache-poc-backend
+# General Go ignores
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# ========================
+# Database
+# ========================
+*.db
+*.db-journal
+*.db-wal
+*.db-shm

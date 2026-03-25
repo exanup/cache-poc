@@ -1,0 +1,12 @@
+{
+  "name": "cache-poc",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "dev:frontend": "pnpm --dir apps/frontend dev",
+    "dev:backend": "go -C services/backend run .",
+    "build:frontend": "pnpm --dir apps/frontend build",
+    "build:backend": "go -C services/backend build .",
+    "build": "pnpm run build:frontend && pnpm run build:backend"
+  }
+}
